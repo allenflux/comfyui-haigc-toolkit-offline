@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-haigc-toolkit-offline"
+description = "Offline-ready, memory-guarded repackaging of comfyui_haigc_toolkit with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.0.1"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-haigc-toolkit-offline"
+Upstream = "https://github.com/HAIGC/comfyui_haigc_toolkit.git"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "comfyui_haigc_toolkit (Offline)"
+Icon = ""
