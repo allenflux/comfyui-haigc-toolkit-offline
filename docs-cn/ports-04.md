@@ -1,4 +1,4 @@
-# comfyui\_haigc\_toolkit · 接线图册
+# HAIGC Toolkit · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-03.md)
 
@@ -18,17 +18,7 @@
 
 工作流标识 `HAIGC_VideoAudioRepeat`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["音频匹配视频"]
-    A["images · IMAGE<br/>音频 · AUDIO<br/>视频帧率 · FLOAT<br/>音频处理方式 · COMBO"] -->|必填| N
-    B["原视频音频 · AUDIO"] -->|可选| N
-    N -->|输出| Z["视频 · IMAGE<br/>音频 · AUDIO<br/>输出帧数 · INT<br/>输出时长 · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![音频匹配视频 🎵 · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -48,17 +38,7 @@ flowchart LR
 
 工作流标识 `HAIGC_AudioPreview`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["音频预览剪辑"]
-    A["audio_1 · AUDIO<br/>剪辑模式 · COMBO"] -->|必填| N
-    B["audio_2 · AUDIO<br/>串联输入 · AUDIO<br/>起始时间 · FLOAT<br/>结束时间 · FLOAT"] -->|可选| N
-    N -->|输出| Z["音频 · AUDIO<br/>仅当前裁剪音频 · AUDIO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![音频预览剪辑 🎵 · 接线图](art/node-032.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -77,17 +57,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoLastFrame`　·　菜单 `HAIGC工具集/视频处理`
 
-```mermaid
-flowchart LR
-    N["获取视频尾帧"]
-    A["images · IMAGE<br/>提取模式 · COMBO<br/>帧数N · INT<br/>重复输出次数 · INT"] -->|必填| N
-    B["输出帧信息 · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["尾帧图像 · IMAGE<br/>总帧数 · INT<br/>提取帧数 · INT<br/>输出帧数 · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![获取视频尾帧 🎞️ · 接线图](art/node-033.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -107,15 +77,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoSubtitleEnhanced`　·　菜单 `HAIGC工具集/视频处理`
 
-```mermaid
-flowchart LR
-    N["视频字幕增强版(v2.6)"]
-    A["images · IMAGE<br/>字幕文本 · STRING<br/>字体选择 · COMBO<br/>字体大小 · INT<br/>另有 34 项"] -->|必填| N
-    N -->|输出| Z["图像 · IMAGE<br/>开始时间 · FLOAT<br/>结束时间 · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![视频字幕增强版(v2.6) 🎬 · 接线图](art/node-034.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -167,17 +129,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoSubtitleTimestampPro`　·　菜单 `HAIGC工具集/视频处理`
 
-```mermaid
-flowchart LR
-    N["视频字幕时间戳(专业版)"]
-    A["images · IMAGE<br/>字幕格式 · COMBO<br/>字幕内容 · STRING<br/>视频帧率 · FLOAT<br/>另有 26 项"] -->|必填| N
-    B["渐变色数量 · COMBO<br/>渐变色1 · STRING<br/>渐变色2 · STRING<br/>渐变色3 · STRING<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["图像 · IMAGE<br/>开始时间 · FLOAT<br/>结束时间 · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![视频字幕时间戳(专业版) ⚡ · 接线图](art/node-035.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -226,15 +178,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoTransition`　·　菜单 `HAIGC工具集/视频处理`
 
-```mermaid
-flowchart LR
-    N["视频拼接过渡"]
-    A["视频A · IMAGE<br/>视频B · IMAGE<br/>过渡类型 · COMBO<br/>过渡时长帧数 · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["合成视频 · IMAGE<br/>总帧数 · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![视频拼接过渡 🔗 · 接线图](art/node-036.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -254,15 +198,7 @@ flowchart LR
 
 工作流标识 `HAIGC_TimestampTextReplace`　·　菜单 `haigc_toolkit/subtitle`
 
-```mermaid
-flowchart LR
-    N["时间戳文本替换(专业版)"]
-    A["时间戳文本 · STRING<br/>时间戳格式 · COMBO<br/>替换模式 · COMBO<br/>替换文本 · STRING<br/>另有 9 项"] -->|必填| N
-    N -->|输出| Z["处理后的时间戳文本 · STRING<br/>处理报告 · STRING<br/>段落数 · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![时间戳文本替换(专业版) 📝 · 接线图](art/node-037.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

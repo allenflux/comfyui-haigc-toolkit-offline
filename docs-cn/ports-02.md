@@ -1,4 +1,4 @@
-# comfyui\_haigc\_toolkit · 接线图册
+# HAIGC Toolkit · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `HAIGC_VideoBatchWriter`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["批量视频保存"]
-    A["视频1 · IMAGE<br/>视频帧率 · FLOAT<br/>输出目录 · STRING<br/>文件名前缀 · STRING<br/>另有 4 项"] -->|必填| N
-    B["视频2 · IMAGE<br/>视频3 · IMAGE<br/>视频4 · IMAGE<br/>视频5 · IMAGE"] -->|可选| N
-    N -->|输出| Z["保存路径 · STRING<br/>文件列表 · STRING<br/>成功数量 · INT<br/>报告 · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![批量视频保存 💾 · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -60,15 +50,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoSeamlessLoop`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["无限循环"]
-    A["images · IMAGE<br/>视频帧率 · FLOAT<br/>过渡时长 · FLOAT<br/>过渡模式 · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["视频 · IMAGE<br/>输出帧数 · INT<br/>输出时长 · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![无限循环 ♾️ · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -87,15 +69,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoFade`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["淡入淡出"]
-    A["images · IMAGE<br/>视频帧率 · FLOAT<br/>淡入时长 · FLOAT<br/>淡出时长 · FLOAT"] -->|必填| N
-    N -->|输出| Z["视频 · IMAGE<br/>输出帧数 · INT<br/>输出时长 · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![淡入淡出 🌅 · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -113,15 +87,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoPiP`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["画中画"]
-    A["主视频 · IMAGE<br/>副视频 · IMAGE<br/>视频帧率 · FLOAT<br/>副画面位置 · COMBO<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["视频 · IMAGE<br/>输出帧数 · INT<br/>输出时长 · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![画中画 📺 · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -145,15 +111,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoCrop`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["画面裁切"]
-    A["images · IMAGE<br/>视频帧率 · FLOAT<br/>裁切X坐标 · INT<br/>裁切Y坐标 · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["视频 · IMAGE<br/>输出帧数 · INT<br/>输出时长 · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![画面裁切 ✂️ · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -173,17 +131,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoMask`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["蒙版功能"]
-    A["video1 · IMAGE<br/>视频帧率 · FLOAT<br/>多视频模式 · COMBO<br/>蒙版类型 · COMBO<br/>另有 25 项"] -->|必填| N
-    B["video2 · IMAGE<br/>video3 · IMAGE"] -->|可选| N
-    N -->|输出| Z["视频 · IMAGE<br/>输出帧数 · INT<br/>输出时长 · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![蒙版功能 🎭 · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -228,17 +176,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoWriter`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["视频保存"]
-    A["images · IMAGE<br/>视频帧率 · FLOAT<br/>输出路径 · STRING<br/>视频编码 · COMBO<br/>另有 3 项"] -->|必填| N
-    B["音频 · AUDIO<br/>视频信息 · HAIGC_VIDEOINFO<br/>自定义比特率_Kbps · FLOAT<br/>音频比特率_Kbps · FLOAT"] -->|可选| N
-    N -->|输出| Z["视频 · IMAGE<br/>音频 · AUDIO<br/>视频信息 · HAIGC_VIDEOINFO<br/>文件路径 · STRING<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![视频保存 💾 · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -268,15 +206,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoInfoParser`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["视频信息解析器"]
-    A["video_info · HAIGC_VIDEOINFO"] -->|必填| N
-    N -->|输出| Z["宽度 · INT<br/>高度 · INT<br/>帧率 · FLOAT<br/>帧数 · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![视频信息解析器 🔍 · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -293,15 +223,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoInfoPreview`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["视频信息预览"]
-    A["video_info · HAIGC_VIDEOINFO"] -->|必填| N
-    N -->|输出| Z["video_info · HAIGC_VIDEOINFO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![视频信息预览 📝 · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -316,15 +238,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoReverse`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["视频倒放"]
-    A["images · IMAGE<br/>视频帧率 · FLOAT"] -->|必填| N
-    N -->|输出| Z["视频 · IMAGE<br/>输出帧数 · INT<br/>输出时长 · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![视频倒放 🔄 · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

@@ -1,4 +1,4 @@
-# comfyui\_haigc\_toolkit · 接线图册
+# HAIGC Toolkit · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-02.md)　·　[下一页](ports-04.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `HAIGC_VideoPreview`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["视频剪辑预览"]
-    A["起始帧 · INT<br/>结束帧 · INT<br/>剪辑模式 · COMBO<br/>seed · INT"] -->|必填| N
-    B["视频 · IMAGE<br/>音频 · AUDIO<br/>视频信息 · HAIGC_VIDEOINFO"] -->|可选| N
-    N -->|输出| Z["视频 · IMAGE<br/>音频 · AUDIO<br/>视频信息 · HAIGC_VIDEOINFO<br/>起始帧 · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![视频剪辑预览 🎬 · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -56,17 +46,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoLoader`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["视频加载器"]
-    A["视频文件 · COMBO<br/>起始帧 · INT<br/>结束帧 · INT<br/>帧率 · FLOAT<br/>另有 1 项"] -->|必填| N
-    B["视频路径 · STRING<br/>目标宽度 · INT<br/>目标高度 · INT"] -->|可选| N
-    N -->|输出| Z["视频 · IMAGE<br/>音频 · AUDIO<br/>video_info · HAIGC_VIDEOINFO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![视频加载器 📂 · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -88,15 +68,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoSpeed`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["视频变速"]
-    A["images · IMAGE<br/>视频帧率 · FLOAT<br/>变速模式 · COMBO<br/>速度倍数 · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["视频 · IMAGE<br/>输出帧数 · INT<br/>输出时长 · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![视频变速 🎬 · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -116,15 +88,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoLoop`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["视频循环"]
-    A["images · IMAGE<br/>视频帧率 · FLOAT<br/>循环次数 · INT"] -->|必填| N
-    N -->|输出| Z["视频 · IMAGE<br/>输出帧数 · INT<br/>输出时长 · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![视频循环 🔁 · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -141,17 +105,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoTrim`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["视频截取"]
-    A["images · IMAGE<br/>视频帧率 · FLOAT<br/>裁剪模式 · COMBO<br/>开始时间 · FLOAT<br/>另有 3 项"] -->|必填| N
-    B["audio · AUDIO"] -->|可选| N
-    N -->|输出| Z["视频 · IMAGE<br/>音频 · AUDIO<br/>输出帧数 · INT<br/>输出时长 · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![视频截取 ✂️ · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -174,17 +128,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoConcat`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["视频拼接"]
-    A["视频_1 · HAIGC_VIDEOINFO<br/>目标宽度 · INT<br/>目标高度 · INT<br/>目标帧率 · FLOAT<br/>另有 1 项"] -->|必填| N
-    B["视频_2 · HAIGC_VIDEOINFO<br/>视频_3 · HAIGC_VIDEOINFO<br/>视频_4 · HAIGC_VIDEOINFO<br/>视频_5 · HAIGC_VIDEOINFO<br/>另有 5 项"] -->|可选| N
-    N -->|输出| Z["拼接图像 · IMAGE<br/>拼接音频 · AUDIO<br/>视频信息 · HAIGC_VIDEOINFO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![视频拼接 🎞️ · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -212,15 +156,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoRotate`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["视频旋转"]
-    A["images · IMAGE<br/>视频帧率 · FLOAT<br/>旋转角度 · COMBO"] -->|必填| N
-    N -->|输出| Z["视频 · IMAGE<br/>输出帧数 · INT<br/>输出时长 · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![视频旋转 🔄 · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -237,17 +173,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoMontage`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["视频混剪"]
-    A["video1 · IMAGE<br/>video2 · IMAGE<br/>视频帧率 · FLOAT<br/>混剪模式 · COMBO<br/>另有 1 项"] -->|必填| N
-    B["video3 · IMAGE<br/>video4 · IMAGE"] -->|可选| N
-    N -->|输出| Z["视频 · IMAGE<br/>输出帧数 · INT<br/>输出时长 · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![视频混剪 🎞️ · 接线图](art/node-028.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -268,15 +194,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoResize`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["视频缩放"]
-    A["images · IMAGE<br/>视频帧率 · FLOAT<br/>目标宽度 · INT<br/>目标高度 · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["视频 · IMAGE<br/>输出帧数 · INT<br/>输出时长 · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![视频缩放 📐 · 接线图](art/node-029.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -295,15 +213,7 @@ flowchart LR
 
 工作流标识 `HAIGC_VideoFlip`　·　菜单 `HAIGC工具集/视频剪辑`
 
-```mermaid
-flowchart LR
-    N["视频翻转"]
-    A["images · IMAGE<br/>视频帧率 · FLOAT<br/>翻转方式 · COMBO"] -->|必填| N
-    N -->|输出| Z["视频 · IMAGE<br/>输出帧数 · INT<br/>输出时长 · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![视频翻转 🔀 · 接线图](art/node-030.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
